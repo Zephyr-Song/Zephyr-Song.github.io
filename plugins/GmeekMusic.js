@@ -17,6 +17,8 @@
     { name: "空山灵雨 feat.旅行团", artist: "新裤子/旅行团乐队", url: "https://music.163.com/song/media/outer/url?id=2712645752.mp3", cover: "https://p3.music.126.net/arfLbEKWiZlHnSkC-FQacw==/109951172161804297.jpg", id: "2712645752" },
     { name: "红", artist: "罗言", url: "https://music.163.com/song/media/outer/url?id=1918576268.mp3", cover: "https://p2.music.126.net/G-inyKjA-jO5MuOuV3g7Pg==/109951167027986653.jpg", id: "1918576268" },
     { name: "雪 Distance", artist: "Capper/罗言", url: "https://music.163.com/song/media/outer/url?id=2026224214.mp3", cover: "https://p2.music.126.net/cGTKkFl5qcXIDYPo7PrmDA==/109951168431655039.jpg", id: "2026224214" },
+    { name: "冬天又来临", artist: "罗言", url: "https://music.163.com/song/media/outer/url?id=3460493895.mp3", cover: "https://p3.music.126.net/TnaPKtQVBg_kT3OOpxtH0Q==/109951174269909108.jpg", id: "3460493895" },
+    { name: "十二月的奇迹", artist: "罗言", url: "https://music.163.com/song/media/outer/url?id=2650136893.mp3", cover: "https://p4.music.126.net/5iX3dhC570qFn1UpN7LTMw==/109951170188105517.jpg", id: "2650136893" },
     { name: "若把你", artist: "Kirsty刘瑾睿", url: "https://music.163.com/song/media/outer/url?id=865632948.mp3", cover: "https://p4.music.126.net/M877M2-VhWZiLPVFORf9iQ==/109951163401482434.jpg", id: "865632948" },
     { name: "杀死那个石家庄人", artist: "万能青年旅店", url: "https://music.163.com/song/media/outer/url?id=386844.mp3", cover: "https://p1.music.126.net/W1kczDCB4-r-uNAznD1ljg==/108851651165850.jpg", id: "386844" },
 
@@ -114,11 +116,77 @@
     { name: "Mine (Illenium Remix)", artist: "ILLENIUM/Phoebe Ryan", url: "https://music.163.com/song/media/outer/url?id=30780496.mp3", cover: "https://p3.music.126.net/94Zjhb6ibXN9jpIjRQDbUw==/7762552092459017.jpg", id: "30780496" },
     { name: "Best of 2012: Payphone/Call Me Maybe/Wide Awake/Starship/We Are Young", artist: "Anthem Lights", url: "https://music.163.com/song/media/outer/url?id=33418570.mp3", cover: "https://p3.music.126.net/1IzMedyRibuL0f4aH3B13Q==/109951164855810320.jpg", id: "33418570" },
     { name: "心动一半", artist: "Gareth.T", url: "https://music.163.com/song/media/outer/url?id=3465201773.mp3", cover: "https://p4.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg", id: "3465201773" },
-    { name: "冬天又来临", artist: "罗言", url: "https://music.163.com/song/media/outer/url?id=3460493895.mp3", cover: "https://p3.music.126.net/TnaPKtQVBg_kT3OOpxtH0Q==/109951174269909108.jpg", id: "3460493895" },
 
   ];
 
 var HARDCODED_LYRICS = {
+    '2650136893': `[00:00.00] 原唱 : EXO（엑소）
+[00:00.06] 作词Lyrics by : 长友美知惠/刘源
+[00:00.12] 作曲Composition by : Don Spike/Andreas Stone/Ricky Hanley
+[00:00.18] 改编词曲 : 罗言
+[00:00.24] 人声编辑Vocal Editor : 罗言
+[00:00.30] 和声Backing Vocals by : 罗言
+[00:00.36] 编曲Arrangement : LusciousBB
+[00:00.42] 制作人Produced by : 罗言/ADE陶兴轩
+[00:00.48] 吉他Guitar : 雷十一
+[00:00.54] 录音Recorded by : 罗言
+[00:00.61] 录音室Recorded at : Moonbaby Studio
+[00:00.67] 混音 : ADE陶兴轩
+[00:00.73] 母带Mastered by : 张步若@rss
+[00:00.80]我望眼欲穿 看我看不到的你
+[00:08.67]我侧耳倾听 听我听不到的你
+[00:13.96]
+[00:32.73]我望眼欲穿 看我看不到的你
+[00:40.59]我侧耳倾听 听我听不到的你
+[00:48.87]看到曾看不见的画面
+[00:52.74]听到听不见的声线
+[00:56.57]你给了我超能力
+[00:59.60]在你离开了我以后
+[01:01.94]
+[01:04.55]曾经的我 太过自私 只照顾我自己
+[01:12.68]曾经的我 太傻不懂珍惜你的心
+[01:20.71]现在的我 一天天在改变
+[01:24.86]明明你不在我身边
+[01:28.49]却因为你而改变 因为你给的爱
+[01:34.53]
+[01:36.30]把时间冻结
+[01:40.62]回到你身边
+[01:44.54]那回忆的书
+[01:48.39]翻回过去那一页
+[01:52.79]那一页的你我
+[01:55.36]
+[02:00.81]明明我 不再拥有你了
+[02:08.54]可我在飘满雪的十二月里
+[02:12.63]等一个奇迹
+[02:14.08]
+[02:16.91]如果时间可以冻结
+[02:20.82]请回到我看到你眼睛之前
+[02:24.62]我睁开眼 接受这宿命的重演
+[02:28.67]一遍一遍
+[02:30.20]
+[02:32.68]曾经的我 太过自私 只照顾我自己
+[02:40.59]曾经的我 太傻不懂珍惜你的心
+[02:48.50]现在的我 一天天在改变
+[02:52.71]明明你不在我身边
+[02:56.27]却因为你而改变 因为你给的爱
+[03:04.68]把时间冻结
+[03:08.54]回到你身边
+[03:12.53]那回忆的书
+[03:16.53]翻回过去那一页
+[03:20.84]那一页的你我
+[03:23.12]
+[03:32.53]明明我 不再拥有你了
+[03:40.54]可我在飘满雪的十二月里
+[03:45.59]等一个奇迹
+[03:47.24]
+[03:48.24] 出品人 : 喜剧哥老关 @WhichwayMusic
+[03:48.84] 出品 : WhichwayMusic/深声不息@SS MUSIC/索尼音乐
+[03:49.45] OP : DWB Music Ltd.
+[03:50.06] SP : Universal Music Publishing CHINA
+[03:50.67] OP: RoastingHouse Music / Soundgraphics Inc. admin by Music Cube, Inc.
+[03:51.28] SP: 北京石刻欣乐文化有限公司
+[03:51.88] 【本音乐作品已获得版权方正版授权，任何人不得擅自翻唱或商用，违者将追究法律责任】
+`,
     '30780496': `[00:00.000] 作词 : Phoebe Ryan
 [00:01.000] 作曲 : ILLENIUM
 [00:02.000] 编曲 : ILLENIUM
