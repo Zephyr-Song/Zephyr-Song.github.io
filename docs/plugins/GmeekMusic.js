@@ -111,10 +111,216 @@
     { name: "下雨天", artist: "与少年他/芝麻Mochi", url: "https://music.163.com/song/media/outer/url?id=1426112587.mp3", cover: "https://p3.music.126.net/qRfggLX2Va3Wslqjr7FxSg==/109951164742550320.jpg", id: "1426112587" },
     { name: "空", artist: "徐海俏", url: "https://music.163.com/song/media/outer/url?id=1372060183.mp3", cover: "https://p3.music.126.net/loPUgrajdDnixh2Jemk2EQ==/109951164150451518.jpg", id: "1372060183" },
     { name: "烟袋斜街", artist: "接个吻，开一枪/SaMZIng", url: "https://music.163.com/song/media/outer/url?id=464863017.mp3", cover: "https://p4.music.126.net/tTRaVql9l0ZwQ2Y3oSZ9pQ==/109951162874838750.jpg", id: "464863017" },
+    { name: "Mine (Illenium Remix)", artist: "ILLENIUM/Phoebe Ryan", url: "https://music.163.com/song/media/outer/url?id=30780496.mp3", cover: "https://p3.music.126.net/94Zjhb6ibXN9jpIjRQDbUw==/7762552092459017.jpg", id: "30780496" },
+    { name: "Best of 2012: Payphone/Call Me Maybe/Wide Awake/Starship/We Are Young", artist: "Anthem Lights", url: "https://music.163.com/song/media/outer/url?id=33418570.mp3", cover: "https://p3.music.126.net/1IzMedyRibuL0f4aH3B13Q==/109951164855810320.jpg", id: "33418570" },
+    { name: "心动一半", artist: "Gareth.T", url: "https://music.163.com/song/media/outer/url?id=3465201773.mp3", cover: "https://p4.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg", id: "3465201773" },
+    { name: "冬天又来临", artist: "罗言", url: "https://music.163.com/song/media/outer/url?id=3460493895.mp3", cover: "https://p3.music.126.net/TnaPKtQVBg_kT3OOpxtH0Q==/109951174269909108.jpg", id: "3460493895" },
 
   ];
 
 var HARDCODED_LYRICS = {
+    '30780496': `[00:00.000] 作词 : Phoebe Ryan
+[00:01.000] 作曲 : ILLENIUM
+[00:02.000] 编曲 : ILLENIUM
+[00:21.300]When it went down
+[00:23.570]It was so hard to breathe
+[00:26.280]I gave up everything
+[00:28.700]In the slow fall down to the floor
+[00:33.420]Life was escaping me
+[00:35.760]I couldn’t find myself
+[00:38.200]Till it was all lost
+[00:40.860]Not anymore
+[00:42.740]I’m holding on to all the pieces of my heart’s debris
+[00:47.670]Till it’s time
+[00:50.670]I’ll… I’ll pull it together and fix myself eventually
+[00:57.200]I know it’s mine
+[00:59.720]I found gold in the wreckage
+[01:01.920]Put it on a necklace
+[01:04.320]Keepin’ it cause I-I-I, I know that it’s mine
+[01:09.100]I wear it like a message
+[01:11.670]So I don’t forget it
+[01:14.140]Keepin’ it cause I-I-I, I know that it’s mine
+[01:19.700]I know that it's mine mine mine
+[01:24.480]I know that it's mine mine mine
+[01:29.280]I know that it's mine mine mine
+[01:34.170]I know that it's mine mine mine
+[01:41.500]I know that it's mine
+[01:51.230]I know that it's mine
+[01:56.160]I know that it's mine
+[02:02.970]Facing the change
+[02:05.320]But it’s still tough to see
+[02:07.900]At first I fought it all
+[02:10.900]I was so mean
+[02:12.900]I’m still unsure
+[02:15.100]How it’s supposed to be
+[02:17.470]But digging everyday now by the skin of my teeth
+[02:22.070]Until I learn
+[02:24.620]I’m holding on to all the pieces of my heart’s debris
+[02:29.330]Till it’s time
+[02:32.480]I’ll… I’ll pull it together and fix myself eventually
+[02:39.010]I know it’s mine
+[02:41.420]I found gold in the wreckage
+[02:43.720]Put it on a necklace
+[02:46.200]Keepin’ it cause I-I-I, I know that it’s mine
+[02:50.970]I wear it like a message
+[02:53.400]So I don’t forget it
+[02:55.960]Keepin’ it cause I-I-I, I know that it’s mine
+[03:03.960]I know that it’s mine
+[03:13.610]I know that it’s mine
+[03:23.330]I know that it’s mine
+[03:33.070]I know that it’s mine
+`,
+    '33418570': `[00:00.00] 作曲 : Anthem Lights
+[00:00.67]I’m at a payphone
+[00:02.70]I threw a wish in the well
+[00:04.51]Don’t ask me I’ll never tell
+[00:06.75]I looked to you as it fell
+[00:08.81]And now you’re in my way
+[00:11.62]I trade my soul for a wish
+[00:13.97]Pennies and dimes for a kiss
+[00:16.29]I wasn't looking for this
+[00:18.55]But now you’re in my way
+[00:21.80]I've wasted my nights
+[00:23.79]You turned out the lights
+[00:26.22]Now I’m paralyzed
+[00:28.38]Still stuck in that time when we called it love
+[00:33.22]But even the sun sets in paradise
+[00:38.38]I’m at a payphone
+[00:40.34]Hey I just met you
+[00:42.14]And this is crazy
+[00:44.63]But here’s my number
+[00:47.10]So call me maybe
+[00:49.33]It’s hard to look right
+[00:51.54]At you baby
+[00:54.91]Here’s my number
+[00:57.55]I’m at a payphone trying to call home
+[01:01.85]All of my change I spent on you
+[01:06.78]Where have the times gone
+[01:09.80]Baby it’s all wrong
+[01:11.46]Where are the plans we made for two
+[01:15.82]If happy ever after did exist
+[01:20.41]I would still be holding you like this
+[01:25.40]All those fairy tales are full of it
+[01:29.91]One more stupid love song I’ll be sick
+[01:35.86]Yeah falling from cloud nine
+[01:42.44]Crashing from the high
+[01:48.69]Letting go tonight
+[01:54.79]Falling from cloud nine
+[02:00.41]Star-ships are meant to fly
+[02:04.20]Hands up and touch the sky
+[02:08.20]Let’s do this one last time
+[02:12.30]Let’s do this one more time
+[02:16.20]One more time
+[02:18.16]One more time
+[02:23.60]Tonight
+[02:27.64]We are young
+[02:31.50]So let’s set the world on fire
+[02:37.30]We can burn brighter
+[02:39.87]Than the sun
+[02:45.76]Tonight
+[02:50.31]We are young
+[02:55.43]So let’s set the world on fire
+[02:59.70]We can burn brighter
+[03:02.46]Than the sun
+[03:08.35]Tonight
+[03:12.53]Call me maybe at a payphone
+[03:14.38]wide awake and standing on
+[03:16.10]a star-ship waiting while
+[03:17.43]we’re young
+[03:18.53]tonight
+`,
+    '3465201773': `[00:00.00] 作词 : 易家扬
+[00:01.00] 作曲 : Gareth.T/Nic Tsui
+[00:02.00] 编曲 : Devlin Chen/Gareth.T/曹玮/Nic Tsui/叶崇恩
+[00:14.95]绝无仅有的晚安
+[00:18.63]月光在万物之上
+[00:22.19]我要牵手却没胆量
+[00:25.63]没取名字的海滩
+[00:29.95]春天被冬天喜欢
+[00:33.71]孤独的瞧着远方
+[00:37.19]别独自把未来写完
+[00:40.59]或许可以说早安
+[00:44.35]不敢说从此这两个字 梦里没有倒影
+[00:52.15]那半糖的相遇 那微酸的别离
+[00:59.07]我们把心动一半 两个人同行的傍晚
+[01:06.59]怕只用星光 无法填满
+[01:10.59]都别辜负这种喜欢
+[01:14.39]于是心动一半
+[01:17.79]我这次真的想大喊
+[01:21.55]回忆的降落伞 落在手掌上
+[01:25.67]没有之一 你是唯一的亮
+[01:45.03]时间比蜗牛还慢
+[01:48.79]胡扯些昨日勇敢
+[01:52.23]不相信我这男子汉
+[01:55.59]告白可以那么烂
+[01:59.83]爱是个疯字还是疯子 答案沉入海里
+[02:07.19]那笑脸的谜语 那哭脸的无题
+[02:14.03]我们把心动一半 两个人同行的傍晚
+[02:21.59]怕只用星光 无法填满
+[02:25.63]都别辜负这种喜欢
+[02:29.35]于是心动一半
+[02:32.79]我这次真的想大喊
+[02:36.55]回忆的降落伞 落在手掌上
+[02:40.67]没有之一 你是唯一的亮
+[02:47.83]心跳很慢 不想从你的回眸中看到遗忘
+[02:59.07]我不怕心动一半 把想你变成新习惯
+[03:06.63]拿无声暮光 交换夕阳
+[03:10.67]给我一天说出喜欢
+[03:14.39]那天心动一半
+[03:17.79]哪怕说未来可能困难
+[03:22.47]去 等看天亮
+[03:25.67]两人一心 牵手心跳沙滩
+[03:48.37] 音频工程师 : Chen Chia Ying
+[03:48.82] 吉他 : Nic Tsui
+[03:49.28] 鼓 : Devlin Chen
+[03:49.73] 钢琴 : 叶崇恩
+[03:50.19] 人声 : Gareth.T
+[03:50.64] 贝斯 : 曹玮
+[03:51.09] 母带工程师 : Randy Merrill
+[03:51.55] 艺人制作统筹 : Nicholas Cheung
+[03:52.00] 吉他录音 : Chen Chia Ying/Shang Po Lin
+[03:52.46] 人声录音工程师 : Chen Chia Ying/Shang Po Lin
+[03:52.91] 混音师 : Heidi Wang
+`,
+    '3460493895': `[00:00.000] 作词Lyrics by : 罗言
+[00:01.000] 作曲Composition by : 罗言
+[00:02.000] 人声编辑Vocal Editor : 罗言
+[00:03.000] 和声Backing Vocals by : 罗言
+[00:04.000] 编曲Arrangement : LusciousBB/stonesoway
+[00:05.000] 制作人Produced by : 罗言
+[00:06.000] 录音Recorded by : 罗言
+[00:07.000] 录音室Recorded at : Moonbaby Studio
+[00:08.000] 混音Mix : ADE陶兴轩
+[00:09.000] 母带Mastered : ADE陶兴轩
+[00:15.600] 已经习惯有你在我的周围帮我擦掉那颗眼角的泪
+[00:23.002] 已经习惯你喜欢的口味竟然我也爱上了辣椒味
+[00:30.237] 今年当雪花再来临的时候在你右手边的会是谁
+[00:37.606] 已经做好所有该做的准备却还是这样的方式结尾
+[00:44.322] 当冷气爬上玻璃窗的瞬间
+[00:48.179] 我才发现冬天又来临
+[00:51.654] 只不过在一模一样的房间
+[00:55.514] 你已经不在我的怀里
+[01:14.601] 已经过去了好多个冬天
+[01:17.318] 才懂你不在乎我的眼泪
+[01:21.730] 我总以为我能掌握好一切
+[01:24.795] 到头来全都是我自以为
+[01:29.306] 今年当雪花再来临的时候在你右手边的会是谁
+[01:36.667] 已经做好所有该做的准备却还是这样的方式结尾
+[01:43.367] 当冷气爬上玻璃窗的瞬间
+[01:47.345] 我才发现冬天又来临
+[01:50.705] 只不过在一模一样的房间
+[01:54.460] 你已经不在我的怀里
+[02:00.128] 我害怕冬天又来临
+[02:03.327] 雪花降落覆盖了过去
+[02:07.436] 你身上的味道在过期
+[02:10.915] 把你从我的世界抹去
+[02:14.804] 我想你握着我的手
+[02:18.765] 叫我别怕冬天来临
+[02:22.602] 当这首歌又再响起
+[02:26.369] 明年冬天我还是唱给你听
+[02:44.384] 出品人 : 喜剧哥老关@WhichwayMusic
+[02:45.384] 出品 : WhichwayMusic
+`,
     '1386259535': `[00:00.000] 作词 : 王恩信Est/二胖u（王訫）
 [00:01.000] 作曲 : 王恩信Est/二胖u（王訫）
 [00:02.000] 编曲 : TanX
